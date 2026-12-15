@@ -159,8 +159,8 @@ ID|Name|Age|Gender|Phone|Disease|Doctor|Status
 Example:
 
 ```
-1001|Arun Kumar|34|Male|9876543210|Typhoid|Dr. Meena|1
-1002|Priya S|28|Female|9123456780|Fever|-|1
+1001|ABC|34|Male|9876543210|Typhoid|Dr. Meena|1
+1002|XYZ|28|Female|9123456780|Fever|-|1
 ```
 
 A doctor field of `-` means no doctor has been allocated yet. The program converts it back to an empty value when loading.
