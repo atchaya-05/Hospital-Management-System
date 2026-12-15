@@ -116,7 +116,7 @@ Patient registered successfully! Patient ID: 1001
 ```
 ----- PATIENT DETAILS -----
 Patient ID : 1001
-Name       : Arun Kumar
+Name       : ABC
 Age        : 34
 Gender     : Male
 Phone      : 9876543210
